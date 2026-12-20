@@ -1,0 +1,11 @@
+{
+  "mode": "thumbnail",
+  "size": [1920, 1080],
+  "quality": "high",
+  "prompt": "um noob roblox gigante segurando uma espada de fogo, atacando um boss de lava enorme no fundo",
+  "game": {"name": "Sword Legends", "description": "🔥 UPDATE 5 🔥\nTrain your sword, defeat bosses and become the strongest!\nLike and favorite for more updates!\nJoin our group for codes", "genre": "Fighting", "place_id": 0},
+  "reference_images": [],
+  "lora": null,
+  "seed": 1234,
+  "count": 2
+}

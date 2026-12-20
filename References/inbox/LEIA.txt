@@ -1,0 +1,6 @@
+Solte aqui suas imagens de referencia (PNG, JPG, WEBP).
+Quadrada = icone, 16:9 = thumbnail.
+Um .txt com o mesmo nome da imagem vira a nota dela.
+Depois rode em References\tools:  python add_reference.py --tier alto
+(alto = performou bem, baixo = performou mal, sem --tier = user)
+Instrucoes completas: References\README.md

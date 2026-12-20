@@ -1,0 +1,47 @@
+{
+  "_doc": "Configuração do motor thumbengine. Caminhos relativos partem desta pasta (Model\\engine). O motor relê este arquivo a cada pedido.",
+  "paths": {
+    "_doc": "text_encoder_gguf: o codificador de texto (Qwen3-VL-4B, só a parte de linguagem) em GGUF F16, lido direto para a memória. Se ficar vazio, o motor usa os safetensors de text_encoder_dir. text_encoder_dir guarda a configuração e o tokenizer. vae_dir: pasta com config.json e diffusion_pytorch_model.safetensors do VAE (hoje a própria pasta Model).",
+    "transformer_gguf": "../flux-3-image-klein-Q8_0.gguf",
+    "text_encoder_gguf": "../Qwen3VL-4B-Instruct-F16.gguf",
+    "text_encoder_dir": "C:/Users/YOUR_USER/ThumbAI/models/qwen3-vl-4b-instruct",
+    "vae_dir": "..",
+    "hf_config_dir": "thumbengine/hf_configs/flux-3-image-klein",
+    "loras_dir": "C:/Users/YOUR_USER/ThumbAI/loras",
+    "outputs_dir": "../../Outputs",
+    "rules_dir": "../../References/rules",
+    "references_dir": "../../References",
+    "cache_dir": "C:/Users/YOUR_USER/ThumbAI/cache",
+    "prompt_template": "prompt_template.json",
+    "quality": "quality.json"
+  },
+  "runtime": {
+    "_doc": "placement: auto escolhe pela VRAM livre. transformer: gpu (inteiro na GPU, mais rápido) ou group (blocos entram e saem da GPU, para pouca VRAM). text_encoder: gpu, group ou cpu.",
+    "device": "cuda",
+    "transformer_placement": "auto",
+    "text_encoder_placement": "auto",
+    "transformer_vram_margin_gb": 0.9,
+    "text_encoder_group_blocks": 4,
+    "vae_dtype": "float32",
+    "vae_tiling_min_pixels": 1400000,
+    "keep_models_loaded": false,
+    "disk_cap_gb": 2.0,
+    "disk_cap_protect": ["first_real", "round2"],
+    "offline": true
+  },
+  "llm_upsampler": {
+    "_doc": "Escritor de legenda: usa o próprio codificador de texto (Qwen3-VL-4B-Instruct) como LLM, em 4 bits na GPU, para transformar o pedido (em qualquer idioma) numa legenda completa em inglês com as regras de CTR. Se falhar, o motor usa o modelo de texto fixo (template).",
+    "enabled": true,
+    "quantization": "nf4",
+    "max_new_tokens": 640,
+    "repetition_penalty": 1.05,
+    "max_reference_side": 512,
+    "max_captions_per_request": 2,
+    "min_words": 60,
+    "max_words": 420
+  },
+  "lora": {
+    "_doc": "scale padrão do LoRA. O gatilho (trigger) vem do arquivo <nome>.json ao lado do LoRA, escrito pelo thumbtrain.",
+    "default_scale": 1.0
+  }
+}

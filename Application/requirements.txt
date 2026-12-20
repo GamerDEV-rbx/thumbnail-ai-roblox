@@ -1,0 +1,7 @@
+# Ambiente do app (C:\Users\YOUR_USER\ThumbAI\appvenv). A IA usa outro venv (C:\Users\YOUR_USER\ThumbAI\venv).
+pywebview>=6,<7
+pillow>=10
+# só para testes de interface (tests/ e verificação com o Edge headless)
+websocket-client>=1.6
+# empacotamento (packaging/build.ps1 instala)
+# pyinstaller>=6,<7

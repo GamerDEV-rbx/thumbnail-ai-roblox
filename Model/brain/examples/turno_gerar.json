@@ -1,0 +1,14 @@
+{
+  "id": "turn-1",
+  "conversation_id": "conv-1",
+  "message": "faz uma thumbnail pro meu jogo de fábrica de ovos: você choca ovos, coloca na esteira, vende e compra upgrades",
+  "history": [],
+  "attachments": [],
+  "selected_image": null,
+  "effort": "high",
+  "mode": "thumbnail",
+  "size": [1920, 1080],
+  "place": null,
+  "ab_test": false,
+  "lora": null
+}

@@ -1,0 +1,62 @@
+{
+  "_doc": "Níveis de qualidade. steps: passos do modelo destilado (treinado para 4 a 16; 16 é o recomendado). native: resolução em que o modelo gera (múltiplos de 16); depois o motor ajusta para o tamanho exato sem esticar (escala para cobrir e corta o excesso no centro). upscale: lanczos (com nitidez leve) quando a nativa é menor que a final. upsampler: llm (legenda escrita pelo Qwen3-VL a partir do pedido) ou template (texto fixo, mais rápido). references: quantas imagens de referência são usadas e o tamanho máximo de cada uma (em pixels). count: quantidade padrão e máxima de imagens por pedido.",
+  "levels": {
+    "low": {
+      "label": "Baixa",
+      "steps": 8,
+      "native": {"thumbnail": [1024, 576], "icon": [768, 768]},
+      "upscale": "lanczos",
+      "sharpen": 0.5,
+      "upsampler": "template",
+      "max_references": 1,
+      "reference_max_pixels": 262144,
+      "default_count": 1,
+      "max_count": 4
+    },
+    "medium": {
+      "label": "Média",
+      "steps": 12,
+      "native": {"thumbnail": [1360, 768], "icon": [1024, 1024]},
+      "upscale": "lanczos",
+      "sharpen": 0.4,
+      "upsampler": "llm",
+      "max_references": 2,
+      "reference_max_pixels": 409600,
+      "default_count": 1,
+      "max_count": 4
+    },
+    "high": {
+      "label": "Alta",
+      "steps": 16,
+      "native": {"thumbnail": [1536, 864], "icon": [1024, 1024]},
+      "upscale": "lanczos",
+      "sharpen": 0.3,
+      "upsampler": "llm",
+      "max_references": 3,
+      "reference_max_pixels": 589824,
+      "default_count": 1,
+      "max_count": 4
+    },
+    "xhigh": {
+      "label": "Extra alta",
+      "steps": 16,
+      "native": {"thumbnail": [1920, 1088], "icon": [1024, 1024]},
+      "upscale": "lanczos",
+      "sharpen": 0.2,
+      "upsampler": "llm",
+      "max_references": 4,
+      "reference_max_pixels": 786432,
+      "default_count": 1,
+      "max_count": 4
+    }
+  },
+  "oom_fallback": {
+    "_doc": "Se faltar memória de vídeo, o motor tenta de novo nestas resoluções (da maior para a menor) e depois amplia.",
+    "thumbnail": [[1536, 864], [1360, 768], [1024, 576]],
+    "icon": [[1024, 1024], [768, 768]]
+  },
+  "valid_sizes": {
+    "thumbnail": [[1920, 1080]],
+    "icon": [[512, 512], [1024, 1024]]
+  }
+}

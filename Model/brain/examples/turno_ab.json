@@ -1,0 +1,2 @@
+{"id": "turn-4", "message": "faz um teste A/B dessa thumbnail", "effort": "medium", "mode": "thumbnail", "ab_test": true, "ab_count": 3, "selected_image": "img-1",
+ "history": [{"role": "assistant", "text": "Pronto", "images": [{"id": "img-1", "path": "C:/path/to/thumbnail-ai-roblox/Outputs/mock/20261218-214058_mock_40857_0.png", "seed": 11, "mode": "thumbnail"}]}]}

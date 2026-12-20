@@ -1,0 +1,11 @@
+{
+  "mode": "icon",
+  "size": [512, 512],
+  "quality": "medium",
+  "prompt": "rosto de um personagem roblox assustado com um ovo dourado brilhando",
+  "game": {"name": "Egg Hatchers", "description": "Hatch eggs, collect rare pets and trade with friends.", "genre": "Simulation", "place_id": 0},
+  "reference_images": [],
+  "lora": null,
+  "seed": null,
+  "count": 1
+}

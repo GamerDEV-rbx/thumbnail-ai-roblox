@@ -1,0 +1,4 @@
+{"mode": "thumbnail", "size": [1920,1080], "quality": "medium", "prompt": "a huge Noob hatches a glowing golden egg on a conveyor belt",
+ "game": {"name": "Pet Hatchery", "description": "Hatch eggs, put them on the conveyor, sell and buy upgrades!", "genre": "Simulation"},
+ "reference_images": ["C:/path/to/thumbnail-ai-roblox/References/library/thumbnails/user-02538de0f076-thumb.png"], "reference_roles": ["style"], "things_to_show": ["hatching eggs", "eggs riding a conveyor belt", "buying upgrades"],
+ "subject": "a giant classic Noob avatar with yellow skin, blue shirt and green pants", "seed": 7, "count": 1}

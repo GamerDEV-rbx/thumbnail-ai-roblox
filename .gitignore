@@ -1,0 +1,63 @@
+# ---- Model weights (never commit; see THIRD_PARTY_NOTICES.md for their licenses) ----
+*.gguf
+*.safetensors
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.onnx
+
+# ---- Third-party images and collected data (copyright belongs to their creators) ----
+/References/library/
+/References/index.jsonl
+/References/inbox/*
+!/References/inbox/LEIA.txt
+/References/research/data/
+/References/research/contact_sheets/
+/References/knowledge/avatars/*.png
+/References/knowledge/avatars/characters/
+/OutsideImages/
+/ClearlyAI/
+*.jsonl
+
+# ---- Generated output ----
+/Outputs/*
+!/Outputs/.gitkeep
+
+# ---- Python / environments ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+appvenv/
+.env
+*.egg-info/
+
+# ---- Build output ----
+build/
+dist/
+*.spec.bak
+
+# ---- Logs, caches, temp ----
+*.log
+.cache/
+cache/
+Model/training/reports/
+.tmp.drivedownload/
+.tmp.driveupload/
+
+# ---- OS / editor ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# ---- Images: only these are tracked ----
+# (add new images on purpose with `git add -f`)
+*.png
+*.jpg
+*.jpeg
+*.webp
+!/Application/design/screenshots/*.png
+!/Application/packaging/icon.png

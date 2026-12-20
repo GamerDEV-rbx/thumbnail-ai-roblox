@@ -1,0 +1,3 @@
+{"id": "turn-3", "message": "muda o fundo da segunda imagem para um pôr do sol", "effort": "medium", "mode": "thumbnail",
+ "history": [{"role": "user", "text": "faz uma thumbnail"}, {"role": "assistant", "text": "Pronto", "images": [
+   {"id": "img-1", "path": "C:/path/to/thumbnail-ai-roblox/Outputs/mock/20261218-214058_mock_40857_0.png", "seed": 11, "mode": "thumbnail"}, {"id": "img-2", "path": "C:/path/to/thumbnail-ai-roblox/Outputs/mock/20261218-214058_mock_40857_0.png", "seed": 12, "mode": "thumbnail"}]}]}

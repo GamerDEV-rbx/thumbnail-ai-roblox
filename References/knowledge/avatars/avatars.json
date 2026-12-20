@@ -1,0 +1,381 @@
+{
+  "source": "thumbnails.roblox.com (itens oficiais criados pelo Roblox)",
+  "collected_at": "2026-12-18",
+  "items": [
+    {
+      "slug": "robloxian-2-0",
+      "kind": "bundle",
+      "id": 311,
+      "name": "Robloxian 2.0",
+      "role": "corpo padrão em blocos (R15) usado pelo Bacon Hair e pelo Noob modernos",
+      "prompt": "default blocky Robloxian 2.0 body, cylindrical head, rectangular torso, block arms and legs",
+      "catalog_url": "https://www.roblox.com/bundles/311",
+      "file": "robloxian-2-0.png"
+    },
+    {
+      "slug": "man",
+      "kind": "bundle",
+      "id": 238,
+      "name": "Man",
+      "role": "avatar padrão masculino clássico",
+      "prompt": "classic default Roblox male avatar",
+      "catalog_url": "https://www.roblox.com/bundles/238",
+      "file": "man.png"
+    },
+    {
+      "slug": "woman",
+      "kind": "bundle",
+      "id": 239,
+      "name": "Woman",
+      "role": "avatar padrão feminino clássico",
+      "prompt": "classic default Roblox female avatar",
+      "catalog_url": "https://www.roblox.com/bundles/239",
+      "file": "woman.png"
+    },
+    {
+      "slug": "john",
+      "kind": "bundle",
+      "id": 126,
+      "name": "John",
+      "role": "personagem oficial do Roblox (pacote inicial)",
+      "prompt": "Roblox starter character John",
+      "catalog_url": "https://www.roblox.com/bundles/126",
+      "file": "john.png"
+    },
+    {
+      "slug": "lin",
+      "kind": "bundle",
+      "id": 130,
+      "name": "Lin",
+      "role": "personagem oficial do Roblox (pacote inicial)",
+      "prompt": "Roblox starter character Lin",
+      "catalog_url": "https://www.roblox.com/bundles/130",
+      "file": "lin.png"
+    },
+    {
+      "slug": "city-life-woman",
+      "kind": "bundle",
+      "id": 337,
+      "name": "City Life Woman",
+      "role": "corpo feminino estilizado oficial",
+      "prompt": "Roblox City Life Woman body",
+      "catalog_url": "https://www.roblox.com/bundles/337",
+      "file": "city-life-woman.png"
+    },
+    {
+      "slug": "junkbot",
+      "kind": "bundle",
+      "id": 589,
+      "name": "Junkbot",
+      "role": "robô oficial do Roblox",
+      "prompt": "Roblox Junkbot robot character",
+      "catalog_url": "https://www.roblox.com/bundles/589",
+      "file": "junkbot.png"
+    },
+    {
+      "slug": "classic-male-face",
+      "kind": "bundle",
+      "id": 959,
+      "name": "Classic Male Face",
+      "role": "cabeça dinâmica 'Classic Male Face' (sorriso de lado, sobrancelhas). Não é o rosto do Bacon Hair: ele usa o sorriso simples visto no render do Robloxian 2.0",
+      "prompt": "Roblox dynamic head with a smirk",
+      "catalog_url": "https://www.roblox.com/bundles/959",
+      "file": "classic-male-face.png"
+    },
+    {
+      "slug": "pal-hair",
+      "kind": "asset",
+      "id": 63690008,
+      "name": "Pal Hair",
+      "role": "o cabelo do Bacon Hair (o nome vem da franja que parece bacon)",
+      "prompt": "Roblox Pal Hair, brown chunky swept hair that looks like bacon strips",
+      "catalog_url": "https://www.roblox.com/catalog/63690008",
+      "file": "pal-hair.png"
+    },
+    {
+      "slug": "bacon-shirt",
+      "kind": "asset",
+      "id": 144076358,
+      "name": "Blue and Black Motorcycle Shirt",
+      "role": "camisa do Bacon Hair (jaqueta preta aberta, camiseta azul com moto)",
+      "prompt": "black open jacket over a blue t-shirt with a motorcycle print",
+      "catalog_url": "https://www.roblox.com/catalog/144076358",
+      "file": "bacon-shirt.png"
+    },
+    {
+      "slug": "bacon-pants",
+      "kind": "asset",
+      "id": 144076760,
+      "name": "Dark Green Jeans",
+      "role": "calça do Bacon Hair",
+      "prompt": "dark green jeans",
+      "catalog_url": "https://www.roblox.com/catalog/144076760",
+      "file": "bacon-pants.png"
+    }
+  ],
+  "characters": [
+    {
+      "slug": "bacon-hair",
+      "name": "Bacon Hair",
+      "parts": [
+        "robloxian-2-0",
+        "pal-hair",
+        "bacon-shirt",
+        "bacon-pants"
+      ],
+      "descricao": "O avatar padrão de quem acabou de criar a conta: cabelo Pal Hair castanho, jaqueta preta com camiseta azul, calça jeans verde-escura, rosto sorridente clássico. Virou meme de 'jogador novo'. É o herói mais comum das thumbnails de simulador.",
+      "prompt": "Bacon Hair Roblox avatar: brown Pal Hair, black open jacket over a blue t-shirt, dark green jeans, classic smile decal face, blocky Robloxian body, simple block hands"
+    },
+    {
+      "slug": "noob",
+      "name": "Noob",
+      "parts": [],
+      "colors": {
+        "head_and_arms": {
+          "brickcolor": "Bright yellow",
+          "rgb": [
+            245,
+            205,
+            48
+          ]
+        },
+        "torso": {
+          "brickcolor": "Bright blue",
+          "rgb": [
+            13,
+            105,
+            172
+          ]
+        },
+        "legs": {
+          "brickcolor": "Br. yellowish green",
+          "rgb": [
+            164,
+            189,
+            71
+          ]
+        }
+      },
+      "descricao": "O avatar clássico de 2006 a 2010: cabeça e braços amarelos, tronco azul, pernas verdes, sem cabelo, rosto sorridente. Sinônimo de iniciante e de 'old Roblox'.",
+      "prompt": "classic Roblox Noob avatar: bright yellow head and arms, bright blue torso, yellow-green legs, no hair, classic smile decal face, blocky body"
+    },
+    {
+      "slug": "guest",
+      "name": "Guest",
+      "parts": [],
+      "descricao": "Visitante sem conta (removido em 2017): boné preto com o logo antigo do Roblox, camiseta preta, calça cinza. Usado em memes de nostalgia.",
+      "prompt": "Roblox Guest avatar: black cap with an old R logo, black t-shirt, grey pants, blocky body"
+    }
+  ],
+  "rendered_characters": {
+    "how": "Montados no Roblox Studio (lugar novo e vazio, sem salvar) com HumanoidDescription e itens oficiais do catálogo; poses feitas girando as juntas R6; capturados pelo viewport com fundo cinza claro e recortados em 768x768.",
+    "rendered_at": "2026-12-19",
+    "folder": "characters/",
+    "characters": [
+      {
+        "slug": "bacon-hair-boy",
+        "name": "Bacon Hair",
+        "rig": "R6",
+        "assets": {
+          "hair": 63690008,
+          "shirt": 144076358,
+          "pants": 144076760,
+          "face": 144075659
+        },
+        "body_colors": {
+          "all": [
+            248,
+            248,
+            248
+          ]
+        },
+        "descricao": "O avatar padrão masculino de 2017: cabelo Pal Hair castanho-alaranjado (parece bacon), jaqueta preta aberta sobre camiseta azul com moto, calça jeans verde-escura, tênis preto e branco pintados na calça, pele branca, rosto Smile clássico. O herói mais comum das thumbnails de simulador.",
+        "prompt": "Bacon Hair Roblox avatar: glossy orange-brown Pal Hair with soft highlights, white skin, simple black Roblox smile, black open jacket over a bright blue t-shirt with a black motorcycle print, dark green textured denim jeans, black and white sneakers, modern R15 Roblox body with rounded blocky limbs and C-shaped claw hands, clean 3D Roblox render, soft studio lighting",
+        "files": {
+          "front": "bacon-hair-boy/front.png",
+          "three-quarter": "bacon-hair-boy/three-quarter.png",
+          "run": "bacon-hair-boy/run.png",
+          "wave": "bacon-hair-boy/wave.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing",
+          "run": "three-quarter side view, running pose with arms and legs swinging",
+          "wave": "three-quarter view, one arm raised high and one arm reaching toward the camera"
+        },
+        "priority": "main",
+        "style_ref": "bacon-hair-boy/style_ref.png",
+        "style_note": "Estilo definido pelo usuário (19/12/2026): render 3D limpo do Roblox, corpo R15 moderno com cantos arredondados e mãos em C, cabelo brilhante, luz suave de estúdio."
+      },
+      {
+        "slug": "bacon-hair-girl",
+        "name": "Bacon Girl",
+        "rig": "R6",
+        "assets": {
+          "hair": 81688919,
+          "shirt": 144076436,
+          "pants": 144076512,
+          "face": 144075659
+        },
+        "body_colors": {
+          "all": [
+            248,
+            248,
+            248
+          ]
+        },
+        "descricao": "A versão feminina padrão de 2017: coque bagunçado ruivo-alaranjado (Auburn Messy Bun), jaqueta jeans azul sobre camiseta listrada cinza e branca, calça jeans rosa (Pink Jeans), pele branca, rosto Smile. Aparece como a 'menina' nas thumbnails de simulador (ex.: referências do usuário). Conferido contra as referências da pasta OutsideImages.",
+        "prompt": "Bacon Girl Roblox avatar: orange-red messy bun hair with loose strands, white skin, expressive Roblox face, light blue denim jacket with rolled cuffs over a grey and white striped shirt, dusty pink jeans, black shoes, modern R15 Roblox body with rounded blocky limbs, cinematic Roblox animation style, dramatic lighting, shallow depth of field",
+        "files": {
+          "front": "bacon-hair-girl/front.png",
+          "three-quarter": "bacon-hair-girl/three-quarter.png",
+          "run": "bacon-hair-girl/run.png",
+          "wave": "bacon-hair-girl/wave.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing",
+          "run": "three-quarter side view, running pose with arms and legs swinging",
+          "wave": "three-quarter view, one arm raised high and one arm reaching toward the camera"
+        },
+        "priority": "main",
+        "style_ref": "bacon-hair-girl/style_ref.png",
+        "style_note": "Estilo definido pelo usuário (19/12/2026): look de animação cinematográfica do Roblox, expressões fortes no rosto, luz e profundidade de campo de cinema."
+      },
+      {
+        "slug": "noob",
+        "name": "Noob",
+        "rig": "R6",
+        "assets": {
+          "face": 144075659
+        },
+        "body_colors": {
+          "head_and_arms": [
+            245,
+            205,
+            48
+          ],
+          "torso": [
+            13,
+            105,
+            172
+          ],
+          "legs": [
+            164,
+            189,
+            71
+          ]
+        },
+        "descricao": "O avatar clássico: cabeça e braços amarelos (Bright yellow), tronco azul (Bright blue), pernas verde-amareladas (Br. yellowish green), sem cabelo e sem roupa, rosto Smile. Sinônimo de iniciante e de 'Roblox antigo'.",
+        "prompt": "classic Roblox Noob avatar: bright yellow head and arms, bright blue torso, yellow-green legs, no hair, classic smile face, blocky R6 body",
+        "files": {
+          "front": "noob/front.png",
+          "three-quarter": "noob/three-quarter.png",
+          "run": "noob/run.png",
+          "wave": "noob/wave.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing",
+          "run": "three-quarter side view, running pose with arms and legs swinging",
+          "wave": "three-quarter view, one arm raised high and one arm reaching toward the camera"
+        },
+        "priority": "secondary"
+      },
+      {
+        "slug": "guest",
+        "name": "Guest (aproximação)",
+        "rig": "R6",
+        "assets": {
+          "hat": 607702162,
+          "face": 144075659
+        },
+        "body_colors": {
+          "head_and_arms": [
+            234,
+            184,
+            146
+          ],
+          "torso": [
+            27,
+            27,
+            30
+          ],
+          "legs": [
+            99,
+            95,
+            98
+          ]
+        },
+        "descricao": "Aproximação do Guest (visitante sem conta, removido em 2017): boné preto oficial 'Roblox Baseball Cap', tronco preto, pernas cinza, pele clara. O Guest original tinha o logo antigo do Roblox no boné e na camiseta; aqui só as cores e o boné atual.",
+        "prompt": "Roblox Guest avatar: black Roblox baseball cap, black torso, grey legs, light skin, classic smile face, blocky R6 body",
+        "files": {
+          "front": "guest/front.png",
+          "three-quarter": "guest/three-quarter.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing"
+        },
+        "priority": "secondary"
+      },
+      {
+        "slug": "builderman",
+        "name": "Builderman",
+        "rig": "R15",
+        "assets": {
+          "source": "Players:GetHumanoidDescriptionFromUserId(156), conta oficial do Roblox"
+        },
+        "body_colors": {},
+        "descricao": "Builderman, o mascote oficial do Roblox (conta oficial 156): capacete de obra amarelo com aba azul, camisa laranja com uma chave inglesa vermelha e o logo R, braços e calça azul-marinho, rosto neutro.",
+        "prompt": "Roblox Builderman character: yellow construction hard hat with a cyan brim, orange shirt with a red pipe wrench and an R logo, navy blue arms and pants, neutral face, blocky body",
+        "files": {
+          "front": "builderman/front.png",
+          "three-quarter": "builderman/three-quarter.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing"
+        },
+        "priority": "secondary"
+      },
+      {
+        "slug": "robloxian-2-0",
+        "name": "Robloxian 2.0 (corpo padrão R15)",
+        "rig": "R15",
+        "assets": {
+          "bundle": 311,
+          "outfit": 131929576
+        },
+        "body_colors": {},
+        "descricao": "O corpo padrão R15 'Robloxian 2.0' do pacote oficial: cabeça e braços brancos, tronco azul-claro, pernas azuis, mãos com polegar, rosto neutro. Base dos avatares modernos.",
+        "prompt": "default Roblox R15 Robloxian 2.0 body: white head and arms, light blue torso, blue legs, simple hands, neutral face",
+        "files": {
+          "front": "robloxian-2-0/front.png",
+          "three-quarter": "robloxian-2-0/three-quarter.png"
+        },
+        "views": {
+          "front": "front view, standing, arms at the sides",
+          "three-quarter": "three-quarter view, standing"
+        },
+        "priority": "secondary"
+      }
+    ]
+  },
+  "main_characters": [
+    "bacon-hair-boy",
+    "bacon-hair-girl"
+  ],
+  "main_characters_note": "Decisão do usuário: Bacon Hair e Bacon Girl são os personagens principais. Os outros só entram quando o pedido cita o nome deles.",
+  "aliases": {
+    "bacon": "bacon-hair-boy",
+    "bacon hair": "bacon-hair-boy",
+    "bacon boy": "bacon-hair-boy",
+    "menino bacon": "bacon-hair-boy",
+    "cabelo de bacon": "bacon-hair-boy",
+    "bacon girl": "bacon-hair-girl",
+    "menina bacon": "bacon-hair-girl",
+    "bacon hair girl": "bacon-hair-girl",
+    "garota bacon": "bacon-hair-girl"
+  }
+}

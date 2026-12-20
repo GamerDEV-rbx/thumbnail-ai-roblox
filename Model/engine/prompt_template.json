@@ -1,0 +1,408 @@
+{
+  "_doc": [
+    "Mapa das regras de CTR para o prompt do modelo. O motor relê este arquivo a cada pedido, então dá para ajustar sem mexer no código.",
+    "Os textos que vão para o modelo ficam em inglês (o modelo e o escritor de legenda trabalham em inglês). Os textos do usuário podem estar em português.",
+    "Marcadores: {prompt} pedido do usuário, {subject} sujeito principal, {things} as coisas que se faz no jogo, {description} descrição limpa do jogo, {genre} gênero, {side}/{other_side}/{corner}/{camera} vêm da variante.",
+    "O modo template monta a legenda juntando as frases na ordem de 'order'. O modo llm manda o pedido e estas mesmas regras para o escritor de legenda.",
+    "rule_snippets: ids das regras de References/rules cujos trechos 'Prompt' entram na legenda (aceita curinga, ex.: V*). V1 a V13 vêm de avoid_ai_look.md (evitar cara de IA). Trechos com <marcador> que o motor não sabe preencher ficam de fora."
+  ],
+  "version": 2,
+  "style_anchor": "Stylized 3D render in the polished look of top Roblox game marketing art: blocky Roblox avatar characters with smooth glossy plastic materials, soft bevelled edges and clean simple shapes, vivid saturated colors, crisp detail and a clean professional finish",
+  "default_genre": "simulator",
+  "characters": {
+    "_doc": "Decisão do usuário (19/12/2026): os personagens PRINCIPAIS são o Bacon Hair (menino, bacon-hair-boy) e a Bacon Girl (bacon-hair-girl), no estilo das fotos de referência dele (style_ref em References/knowledge/avatars/avatars.json). Os outros (Noob, Guest, Builderman...) são secundários e só entram quando o pedido cita. Quando a cena pede um jogador genérico e não cita ninguém, entra o 'default'. O texto exato e as imagens de cada personagem vêm do avatars.json.",
+    "main": [
+      "bacon-hair-boy",
+      "bacon-hair-girl"
+    ],
+    "default": "bacon-hair-boy",
+    "max_per_image": 2,
+    "generic_player_words": [
+      "player",
+      "jogador",
+      "jogadora",
+      "guy",
+      "cara",
+      "person",
+      "pessoa",
+      "avatar",
+      "kid",
+      "crianca",
+      "man",
+      "homem",
+      "boy",
+      "menino",
+      "girl",
+      "menina",
+      "character",
+      "personagem",
+      "hero",
+      "heroi"
+    ],
+    "caption_note": "Every Roblox avatar has pure white Roblox skin (RGB 248, 248, 248) on the face, hands and neck, not beige, tan or peach",
+    "_note_doc": "caption_note vai no fim de toda legenda que usa um personagem principal (cor de pele padrão do Roblox, decisão do usuário)."
+  },
+  "thumbnail": {
+    "order": [
+      "style",
+      "roblox",
+      "scene",
+      "subject",
+      "things",
+      "game",
+      "references",
+      "layout",
+      "scale",
+      "moment",
+      "lighting",
+      "palette",
+      "props",
+      "corner",
+      "faces",
+      "plausible",
+      "finish",
+      "rules",
+      "text"
+    ],
+    "style": "Wide 16:9 Roblox game thumbnail. {style_anchor}.",
+    "roblox": "Everything is in the Roblox world: every person is a blocky Roblox avatar and every place and object is built from simple chunky Roblox parts.",
+    "scene": "{prompt}.",
+    "subject": "The main subject is {subject}.",
+    "things": "At least three different things the player does in this game are clearly visible at the same time, each in its own readable zone: in the foreground, {thing_1}; in the middle ground, {thing_2}; in the background, {thing_3}",
+    "game": "The scene comes from a {genre} Roblox game: {description}.",
+    "layout": "{camera}. The hero subject is on the {side} third of the frame and the target of the action sits on the {other_side} third, so one clear story arrow runs diagonally across the frame: the hero acts, the effect travels along the diagonal and lands on the target.",
+    "scale": "Strong scale contrast: the hero is huge and close to the camera, filling about half of the frame height in the foreground, while the background elements are small, simple and far away.",
+    "moment": "The peak moment of the action is frozen mid-motion, with dynamic diagonal poses and motion arcs that point toward the target.",
+    "lighting": "Bright high-key daylight under a clear saturated blue sky with big white clouds, a warm golden key light on the hero, a cool blue fill in the background and a strong rim light that separates the hero from the background.",
+    "palette": "Warm saturated hero colors such as orange, red and yellow against a cool background of sky blue, cyan and teal, with high contrast and clean color separation.",
+    "props": "The scene holds at most six props, each large, simple and easy to read.",
+    "corner": "The {corner} corner of the frame is open bright sky with nothing in it.",
+    "faces": "Every character shows a big, exaggerated, readable facial expression.",
+    "finish": "The hero is in sharp focus with a clean readable silhouette that still reads clearly when the image is shown very small.",
+    "plausible": "Every object is a clean, simple, physically plausible chunky Roblox shape: no decorative petals, flowers, frills, wings, melted ornaments or random swirls growing around objects, and nothing floats without a reason"
+  },
+  "icon": {
+    "order": [
+      "style",
+      "roblox",
+      "scene",
+      "subject",
+      "game",
+      "references",
+      "layout",
+      "outline",
+      "background",
+      "lighting",
+      "palette",
+      "plausible",
+      "safe",
+      "rules",
+      "text"
+    ],
+    "style": "Square 1:1 close-up key art image. {style_anchor}.",
+    "roblox": "The subject is a blocky Roblox avatar or a chunky Roblox-style object.",
+    "scene": "{prompt}.",
+    "subject": "The one subject of the icon is {subject}.",
+    "game": "The icon represents a {genre} Roblox game: {description}.",
+    "layout": "{camera}. One single hero subject is centered and fills about seventy percent of the frame: a close head-and-shoulders view of the main character with a big exaggerated expression, or the one key object of the game.",
+    "outline": "The subject has a bold clean silhouette and a bright rim light that separates it from the background",
+    "background": "The background is a simple saturated color field with one large soft shape behind the subject and no small details.",
+    "lighting": "Bright, high-contrast studio lighting with a warm key light on the subject and a cool rim light from behind.",
+    "palette": "Two or three strong saturated colors, a warm subject against a cool background, readable even at 150 pixels.",
+    "safe": "The background color runs all the way to the four sharp square corners of the image, and all important details stay well inside the canvas",
+    "plausible": "Every object is a clean, simple, physically plausible chunky Roblox shape: no decorative petals, flowers, frills, wings, melted ornaments or random swirls growing around objects, and nothing floats without a reason"
+  },
+  "edit": {
+    "_doc": "Edição de uma imagem já gerada (o usuário clicou nela ou disse 'muda a segunda'). A imagem editada é a primeira referência.",
+    "order": [
+      "instruction",
+      "keep",
+      "references",
+      "rules",
+      "text"
+    ],
+    "instruction": "In the first image: {prompt}.",
+    "keep": "Everything else in the first image stays exactly the same: the composition, camera, characters, poses, colors, lighting and Roblox art style."
+  },
+  "variants": {
+    "_doc": "Cada imagem de um pedido com count > 1 usa a próxima variante, para gerar opções realmente diferentes para o teste de thumbnails do Roblox. variant_index no pedido escolhe a primeira.",
+    "thumbnail": [
+      {
+        "side": "left",
+        "other_side": "right",
+        "corner": "upper-right",
+        "camera": "Low-angle three-quarter shot with a slightly wide lens"
+      },
+      {
+        "side": "right",
+        "other_side": "left",
+        "corner": "upper-left",
+        "camera": "Low-angle three-quarter shot with a slightly wide lens"
+      },
+      {
+        "side": "left",
+        "other_side": "right",
+        "corner": "upper-right",
+        "camera": "Dramatic close shot from just below the hero's eye level"
+      },
+      {
+        "side": "right",
+        "other_side": "left",
+        "corner": "upper-left",
+        "camera": "Heroic eye-level shot with deep perspective"
+      }
+    ],
+    "icon": [
+      {
+        "camera": "Front three-quarter view"
+      },
+      {
+        "camera": "Slight low-angle front view"
+      },
+      {
+        "camera": "Extreme close-up front view"
+      },
+      {
+        "camera": "Three-quarter view turned to the other side"
+      }
+    ]
+  },
+  "genres": {
+    "_doc": "Ajustes por gênero. Só mudam luz, paleta e tratamento do fundo; nunca inventam conteúdo que o jogo não tem. keywords são procuradas no gênero, nome, descrição, pedido e coisas do jogo (sem acento, minúsculas). Sem gênero detectado vale default_genre (o foco do usuário: simuladores, tycoons e incrementais recentes).",
+    "simulator": {
+      "keywords": [
+        "simulator",
+        "simulador",
+        "simulation",
+        "pet",
+        "pets",
+        "grow",
+        "garden",
+        "jardim",
+        "farm",
+        "fazenda",
+        "clicker",
+        "egg",
+        "ovo",
+        "collect",
+        "colet",
+        "brainrot",
+        "rarity",
+        "raridade",
+        "steal",
+        "roubar",
+        "hatch",
+        "chocar"
+      ],
+      "lighting": "Bright sunny day with a clear saturated blue sky, soft warm sunlight and a glowing aura around the most valuable item.",
+      "palette": "Candy-bright saturated colors, warm golden highlights on the key item against a cool sky blue background."
+    },
+    "incremental": {
+      "keywords": [
+        "incremental",
+        "idle",
+        "factory",
+        "fabrica",
+        "upgrade",
+        "merge",
+        "circle",
+        "ride",
+        "conveyor",
+        "esteira",
+        "rebirth",
+        "renascer",
+        "tycoon",
+        "money",
+        "dinheiro",
+        "rich",
+        "rico",
+        "build",
+        "construir",
+        "business",
+        "empresa"
+      ],
+      "lighting": "Bright golden-hour sunlight with a clear blue sky, warm reflections on shiny surfaces and a glow on whatever grows or earns.",
+      "palette": "Warm golds, greens and oranges on the hero side against a cool sky blue background, high contrast."
+    },
+    "horror": {
+      "keywords": [
+        "horror",
+        "terror",
+        "scary",
+        "assustador",
+        "medo",
+        "monstro",
+        "monster",
+        "creepy",
+        "backrooms",
+        "haunted",
+        "assombrad"
+      ],
+      "lighting": "Night scene lit by one strong colored light source and a cold blue moonlight rim, deep shadows around the edges while the hero and the threat stay bright and readable.",
+      "palette": "A dark, cool, desaturated background with one saturated warm accent on the hero and one sickly accent color on the threat, very high contrast."
+    },
+    "survival": {
+      "keywords": [
+        "survival",
+        "sobreviv",
+        "forest",
+        "floresta",
+        "nights",
+        "noites",
+        "zombie",
+        "zumbi",
+        "apocalyp"
+      ],
+      "lighting": "Twilight scene with warm orange firelight on the hero against cool blue shadows and a deep blue sky.",
+      "palette": "Warm firelit hero colors against a cool blue and teal environment, with high contrast."
+    },
+    "fighting": {
+      "keywords": [
+        "fight",
+        "luta",
+        "battleground",
+        "combat",
+        "combate",
+        "pvp",
+        "sword",
+        "espada",
+        "anime",
+        "boss",
+        "chefe",
+        "brawl"
+      ],
+      "lighting": "Dramatic bright sky with a hard warm key light, glowing energy effects on the attack and a bright impact flash where it hits the target.",
+      "palette": "Saturated warm attack colors against a cool dramatic sky, with glowing effects that pop from the background."
+    },
+    "obby": {
+      "keywords": [
+        "obby",
+        "parkour",
+        "platform",
+        "plataforma",
+        "tower",
+        "torre",
+        "jump",
+        "pulo",
+        "escape",
+        "fuga"
+      ],
+      "lighting": "Bright high-key sky with fluffy white clouds, warm sunlight on the hero and strong depth into the distance.",
+      "palette": "Bright saturated platform colors floating against a clean sky blue background."
+    },
+    "racing": {
+      "keywords": [
+        "race",
+        "racing",
+        "corrida",
+        "car",
+        "carro",
+        "drift",
+        "speed",
+        "velocidade",
+        "vehicle",
+        "veiculo",
+        "kart"
+      ],
+      "lighting": "Bright daylight with a low camera, a warm key light on the vehicle and speed streaks in the background only.",
+      "palette": "A glossy saturated warm vehicle color against a cool sky and road, high contrast."
+    },
+    "shooter": {
+      "keywords": [
+        "shooter",
+        "tiro",
+        "gun",
+        "arma",
+        "fps",
+        "sniper",
+        "rivals",
+        "war",
+        "guerra"
+      ],
+      "lighting": "Bright dramatic daylight with a hard warm key light, a bright muzzle flash or impact glow as the brightest point of the frame.",
+      "palette": "Warm hero and effect colors against a cool, simplified background."
+    }
+  },
+  "rule_snippets": {
+    "_doc": "Ids das regras de References/rules (ctr_alto.md, icon.md, avoid_ai_look.md...). A ordem é a ordem na legenda.",
+    "thumbnail": [
+      "A1",
+      "A2",
+      "A21",
+      "V1",
+      "V2",
+      "V3",
+      "V7",
+      "V9"
+    ],
+    "icon": [
+      "I1",
+      "I2",
+      "A21",
+      "V1",
+      "V3",
+      "V7"
+    ],
+    "edit": [
+      "V1",
+      "V2",
+      "V3",
+      "V7"
+    ]
+  },
+  "text": {
+    "_doc": "Por padrão a imagem sai sem texto (o texto entra na edição). Se o pedido tiver texto entre aspas ou palavras como 'texto' ou 'escrito', o texto é pedido.",
+    "none": "All surfaces are clean and plain, and the sky is open, with no letters, words, numbers, signs, logos or watermarks anywhere.",
+    "requested": "The words \"{text}\" appear exactly once in huge bold 3D letters with a thick dark outline in the {corner} area, fully readable.",
+    "request_keywords": [
+      "texto",
+      "escrito",
+      "escrever",
+      "titulo",
+      "letreiro",
+      "palavra",
+      "text",
+      "title",
+      "written",
+      "words",
+      "lettering"
+    ]
+  },
+  "references": {
+    "_doc": "Frases por papel da referência (reference_roles no pedido). Referências de outros jogos entram como 'style': só luz, cor e acabamento, nunca personagens, texto ou logo.",
+    "prefix": "The scene uses ",
+    "roles": {
+      "content": "the characters, items and objects from {ordinal}, kept faithful",
+      "avatar": "the Roblox avatar from {ordinal}, keeping its face, hair, outfit and colors",
+      "place": "the builds, models and props from {ordinal}, which come from the game itself",
+      "style": "only the lighting, color palette and render polish of {ordinal}, without copying its characters, text, logos or layout"
+    }
+  },
+  "game_description_max_chars": 240,
+  "llm": {
+    "system_appendix": [
+      "You are writing the caption for a Roblox game thumbnail or icon: marketing key art whose only job is to make players click. Always plan a stylized 3D render in the look of top Roblox games, never a photograph.",
+      "Everything is Roblox: even an everyday request (a guy drinking coffee) becomes blocky Roblox avatars in a Roblox world built from chunky parts.",
+      "The target is recent, high-performing Roblox simulators, tycoons and incremental games: bright, saturated, one big readable idea, valuable items that glow.",
+      "The request may be in Portuguese or any language; the caption is always English.",
+      "Keep every subject, character, item, place and action the user names. When the request lists things the player does in the game, show at least three of them at once. Only show things that the request, the game description or the reference images establish: never add features, characters or rewards the game does not have.",
+      "Apply the art direction in the request exactly: one idea per image, one clear focal point, the composition, scale contrast, lighting, palette, free corner and prop limit it states. Describe them as concrete visual facts with frame positions.",
+      "Unless the request asks for text in quotes, the image has no text, letters, numbers, logos or UI of any kind; describe plain surfaces and open sky instead.",
+      "Avoid the generic AI look: clean anatomy, the right number of limbs and fingers, coherent blocky Roblox proportions, no melted or merged objects, no gibberish symbols, no waxy over-smoothed surfaces.",
+      "Roblox characters are blocky avatars with a cylindrical head, a simple face and a rectangular body; describe their outfits, colors and expressions concretely.",
+      "When the request lists the things the player does, name at least three of them as separate, clearly visible activities, each in its own zone of the frame (foreground, middle ground, background).",
+      "Default Roblox avatars (Bacon Hair, Bacon Girl) have pure white skin (RGB 248, 248, 248), never beige or tan.",
+      "Keep every object a clean, simple, physically plausible Roblox shape; never add decorative petals, flowers, frills or melted ornaments around objects.",
+      "For a square image, never use the words icon, app, badge, frame, border or rounded corners; describe the background reaching the four square corners. Every object the user names must be clearly visible.",
+      "Write 150 to 300 words."
+    ],
+    "owner_rules_header": "Owner's rules about high and low click-through rate and about the AI look to avoid (may be in Portuguese; apply them):",
+    "owner_rules_max_chars": 3500,
+    "append_after_llm": [
+      "corner",
+      "plausible",
+      "safe",
+      "text"
+    ]
+  }
+}
